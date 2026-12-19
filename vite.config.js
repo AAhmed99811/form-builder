@@ -6,7 +6,13 @@ import { fileURLToPath, URL } from 'node:url'
 // https://vite.dev/config/
 export default defineConfig({
   server: {
-    port: 3001
+    port: 3001,
+    proxy: {
+      "/api": {
+        target: "http://localhost:5000",
+        changeOrigin: true,
+      },
+    },
   },
   devtools: {
     // Remove this `apply` property to enable devtools for build as well

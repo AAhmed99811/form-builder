@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+server/.env
+.env
+
+# Runtime and local server data
+server/data/*
+!server/data/.gitkeep

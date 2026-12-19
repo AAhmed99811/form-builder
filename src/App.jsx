@@ -1,13 +1,8 @@
-import React from 'react'
+import { RouterProvider } from "react-router";
+import router from "@/routes";
 
-const App = () => {
-  return (
-    <div
-      className='text-amber-300'
-    >
-      App
-    </div>
-  )
+function App() {
+  return <RouterProvider router={router} />;
 }
 
-export default App
+export default App;
